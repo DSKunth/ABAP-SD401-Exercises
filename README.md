@@ -25,6 +25,7 @@ The exercises are developed in a SAP BTP, ABAP Environment using Eclipse ADT (AB
 | 7 - Perform Calculations with Timestamps | `ZCL_3964_SOLUTION` | Add flight duration to the output by calculating based on the departure and arrival times |
 | 8 - Create and Use Text Symbols | `ZCL_3964_SOLUTION` | Replace literal text from string templates with text symbols from a text pool |
 | Try it out exercises - Processing strings using functions and regular expressions | `ZCL_3964_PARA_STRING_FUNC`, `ZCL_3964_DESC_FUNC`, `ZCL_3964_PROCESSING_FUNC`, `ZCL_394_PREDICATE_FUNC` | Work with parameters of string functions; String description, processing, and predicate functions  |
+| 9 - Use String Processing Functions | `ZCL_3964_SOLUTION` | Use string processing functions to enrich text symbols with the content of variables |
 
 
 ## Prerequisites and Development Environment
