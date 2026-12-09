@@ -26,6 +26,8 @@ The exercises are developed in a SAP BTP, ABAP Environment using Eclipse ADT (AB
 | 8 - Create and Use Text Symbols | `ZCL_3964_SOLUTION` | Replace literal text from string templates with text symbols from a text pool |
 | Try it out exercises - Processing strings using functions and regular expressions | `ZCL_3964_PARA_STRING_FUNC`, `ZCL_3964_DESC_FUNC`, `ZCL_3964_PROCESSING_FUNC`, `ZCL_394_PREDICATE_FUNC` | Work with parameters of string functions; String description, processing, and predicate functions  |
 | 9 - Use String Processing Functions | `ZCL_3964_SOLUTION` | Use string processing functions to enrich text symbols with the content of variables |
+| Try it out exercises - Joins | `ZCL_3964_JOINS`, `ZCL_3964_OUTER_JOINS` | Exploring Join Syntax and Functioning of Inner, Left Outer, and Right Outer Joins  |
+| 10 - Implement a Nested Join | `ZCL_3964_SOLUTION` | Implement a nested join to read flight connections and airport details in the same SELECT statement |
 
 
 ## Prerequisites and Development Environment
